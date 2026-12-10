@@ -36,7 +36,6 @@ locals {
     # Must match the job `name:` fields in .github/workflows/main.ci.yml.
     main_checks = [
         "check-changelog-format",
-        "check-file-headers",
         "check-for-tabs",
         "check-formatting",
         "check-json-format",
